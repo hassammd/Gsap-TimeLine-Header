@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap");
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cabin", sans-serif;
+  font-optical-sizing: auto;
+  overflow-x: hidden;
+}
+main {
+  width: 100%;
+  height: 100vh;
+  background-image: url(https://images.pexels.com/photos/133953/pexels-photo-133953.jpeg?_gl=1*8g6yu5*_ga*NTkyMzQwODY4LjE3NzQ3MjI5NTc.*_ga_8JE65Q40S6*czE3ODA4Mjg0NjckbzYkZzEkdDE3ODA4Mjg1NDQkajQ3JGwwJGgw);
+  background-size: cover;
+}
+main nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  padding: 30px 50px;
+}
+main nav i {
+  font-size: 30px;
+  cursor: pointer;
+}
+main nav h3 {
+  font-size: 30px;
+}
+.full {
+  background-color: #ffffffa8;
+  width: 40%;
+  height: 100vh;
+  position: absolute;
+  top: 0px;
+  right: -40%;
+  display: flex;
+  align-content: center;
+  padding-left: 50px;
+
+  backdrop-filter: blur(30px);
+}
+.full ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+.full ul li {
+  font-size: 50px;
+  font-weight: 700;
+}
+.close_icon {
+  position: absolute;
+  right: 40px;
+  top: 40px;
+  background-color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  padding: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
